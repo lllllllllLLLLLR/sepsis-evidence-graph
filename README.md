@@ -1,8 +1,8 @@
-# Sepsis Knowledge Graph & Evidence Chain Analysis
+# Tracing evidence in sepsis research
 
-Research project at Université Paris-Saclay: build a **knowledge graph of sepsis literature** by extracting logic/evidence chains from research papers using LLMs, then exploring them as an interactive evidence network.
+This project at Université Paris-Saclay links claims extracted from research papers to their sources. The [structured sample](sepsis_dataset.json) contains **79 records across 19 source IDs**. Explore the same literature through [evidence chains](sepsis_logic_network.html) or a [clustered graph](sepsis_clustered_graph.html) by downloading the HTML files and opening them locally. Model-generated links require verification against the papers.
 
-## Highlights
+## What’s inside
 
 - **LLM-based paper analysis pipeline** — prompts Gemma / OpenRouter-backed LLMs to extract structured claims (population, severity, type) and evidence chains from sepsis papers.
 - **Data cleaning & structured extraction** — notebook-driven pipeline (`2.2_Data` → `2.10_Data_Processing`) that turns raw PDF text into cleaned, section-split records.
@@ -51,4 +51,4 @@ See `requirements.txt`. Key libraries: `google-genai`, `openai` (OpenRouter), `p
 
 ## Notes
 
-- Raw PDF collections, datasets and API secrets are **not** included in this repo (see `.gitignore`) 
+- Raw PDF collections, datasets and API secrets are **not** included in this repo (see `.gitignore`)
