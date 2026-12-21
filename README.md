@@ -33,7 +33,7 @@ jupyter notebook
 python app.py
 ```
 
-> Note: `app.py` and the OpenRouter notebooks need API keys (`config.py` / environment variables) — see the notebooks for expected config.
+The application reads `GOOGLE_API_KEY` from the process environment. Keep credentials outside version control. The offline notebook checks use saved records and require no API credentials.
 
 ## Repository layout
 
