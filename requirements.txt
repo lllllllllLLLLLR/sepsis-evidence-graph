@@ -7,3 +7,9 @@ pydantic>=2.0.0
 requests>=2.31.0
 PyMuPDF>=1.23.0      # PDF text extraction
 jupyter>=1.0.0
+
+pandas>=2
+openpyxl>=3.1
+langchain>=1
+langgraph>=1
+langchain-google-genai>=3

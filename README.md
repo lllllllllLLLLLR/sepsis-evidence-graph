@@ -2,6 +2,12 @@
 
 This project at Université Paris-Saclay links claims extracted from research papers to their sources. The [structured sample](sepsis_dataset.json) contains **79 records across 19 source IDs**. Explore the same literature through [evidence chains](sepsis_logic_network.html) or a [clustered graph](sepsis_clustered_graph.html) by downloading the HTML files and opening them locally. Model-generated links require verification against the papers.
 
+## Offline audit and optional model runs
+
+Start Jupyter in the repository root. [3.15](3.15.ipynb) checks record structure and source coverage. [OpenRouter](OpenRouter.ipynb) previews the archive. Default execution makes no provider calls and installs no packages. The files are research prototypes for literature analysis. Do not submit confidential records or rely on generated material for clinical decisions.
+
+For optional inference install the project requirements. The workbook pipeline expects environment variables `RUN_OPENROUTER=1`, `OPENROUTER_API_KEY`, `PAPER_INPUT_XLSX` and a new `PAPER_OUTPUT_XLSX`. Its first two rows must have Content, Paper_Code, LLM_Model and Category. Enabling this sends text to the provider and can incur charges. The legacy Google workflow is separate and needs `RUN_LITERATURE_API=1`, `GOOGLE_API_KEY` and `GOOGLE_MODEL`. Only the offline paths have been validated.
+
 ## What’s inside
 
 - **LLM-based paper analysis pipeline** — prompts Gemma / OpenRouter-backed LLMs to extract structured claims (population, severity, type) and evidence chains from sepsis papers.
