@@ -1,6 +1,16 @@
-# Tracing evidence in sepsis research
+# Tracing Evidence in Sepsis Research
 
 This project at Université Paris-Saclay links claims extracted from research papers to their sources. The [structured sample](sepsis_dataset.json) contains **79 records across 19 source IDs**. Explore the same literature through [evidence chains](sepsis_logic_network.html) or a [clustered graph](sepsis_clustered_graph.html) by downloading the HTML files and opening them locally. Model-generated links require verification against the papers.
+
+[Inspect the structured sample](sepsis_dataset.json) · [Project index](https://github.com/lllllllllLLLLLR/lllllllllLLLLLR#projects-by-research-area) · Feb – Mar 2026 source files · GitHub, Oct 2026
+
+![Evidence trail → Source ID → Extracted claim → Graph relation → Source review](docs/figures/method.svg)
+
+## What to check
+
+Several records can trace back to the same underlying research. Inspect the original wording, especially negation and conditions, before treating a relation as supported. The offline sample has unknown labels.
+
+Start with the JSON sample. The offline checks do not require model credentials.
 
 ## Offline audit and optional model runs
 
